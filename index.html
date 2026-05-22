@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida Elegante</title>
+
+    <style>
+
+        /* =========================
+           ESTILOS GENERALES
+        ========================= */
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+
+            font-family: Arial, sans-serif;
+
+            background: linear-gradient(to right, #141e30, #243b55);
+
+            padding: 40px;
+        }
+
+        /* =========================
+           CONTENEDOR PRINCIPAL
+        ========================= */
+
+        .cv{
+
+            max-width: 1100px;
+
+            margin: auto;
+
+            background: white;
+
+            border-radius: 25px;
+
+            overflow: hidden;
+
+            box-shadow: 0px 15px 40px rgba(0,0,0,0.4);
+
+            display: grid;
+
+            grid-template-columns: 350px 1fr;
+        }
+
+        /* =========================
+           COLUMNA IZQUIERDA
+        ========================= */
+
+        .izquierda{
+
+            background: #1c2b3a;
+
+            color: white;
+
+            padding: 40px;
+        }
+
+        .perfil{
+
+            text-align: center;
+
+            margin-bottom: 40px;
+        }
+
+        .perfil img{
+
+            width: 180px;
+
+            height: 180px;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            border: 6px solid white;
+
+            box-shadow: 0px 5px 20px rgba(0,0,0,0.5);
+        }
+
+        .perfil h1{
+
+            margin-top: 20px;
+
+            font-size: 32px;
+        }
+
+        .perfil h3{
+
+            margin-top: 10px;
+
+            font-weight: normal;
+
+            color: #00d9ff;
+        }
+
+        /* SECCIONES */
+
+        .seccion{
+
+            margin-bottom: 35px;
+        }
+
+        .seccion h2{
+
+            font-size: 22px;
+
+            margin-bottom: 15px;
+
+            color: #00d9ff;
+
+            border-bottom: 2px solid #00d9ff;
+
+            padding-bottom: 8px;
+        }
+
+        .seccion p{
+
+            line-height: 1.8;
+        }
+
+        .habilidad{
+
+            background: rgba(255,255,255,0.1);
+
+            padding: 10px;
+
+            border-radius: 10px;
+
+            margin-bottom: 10px;
+        }
+
+        /* =========================
+           COLUMNA DERECHA
+        ========================= */
+
+        .derecha{
+
+            padding: 50px;
+
+            background: #ffffff;
+        }
+
+        .titulo{
+
+            font-size: 30px;
+
+            color: #243b55;
+
+            margin-bottom: 20px;
+
+            border-left: 6px solid #00bcd4;
+
+            padding-left: 15px;
+        }
+
+        .texto{
+
+            color: #555;
+
+            line-height: 1.9;
+
+            margin-bottom: 30px;
+        }
+
+        /* EXPERIENCIA */
+
+        .card{
+
+            background: #f5f7fa;
+
+            padding: 25px;
+
+            border-radius: 15px;
+
+            margin-bottom: 25px;
+
+            transition: 0.4s;
+
+            border-left: 6px solid #00bcd4;
+        }
+
+        .card:hover{
+
+            transform: translateY(-8px);
+
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .card h3{
+
+            color: #243b55;
+
+            margin-bottom: 10px;
+        }
+
+        .card span{
+
+            color: #00bcd4;
+
+            font-weight: bold;
+        }
+
+        .card p{
+
+            color: #555;
+
+            margin-top: 10px;
+
+            line-height: 1.8;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media(max-width: 900px){
+
+            .cv{
+
+                grid-template-columns: 1fr;
+            }
+
+            .derecha{
+
+                padding: 30px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="cv">
+
+        <!-- =========================
+             IZQUIERDA
+        ========================= -->
+
+        <div class="izquierda">
+
+            <div class="perfil">
+
+                <img src="imagen/Foto.jpg" alt="Foto Perfil">
+
+                <h1>Jan Franco Quintero Parada</h1>
+
+                <h3>Estudiante de ing Sistemas (UFPSO)</h3>
+
+            </div>
+
+            <div class="seccion">
+
+                <h2>Contacto</h2>
+
+                <p>📞 315 527 8268</p>
+
+                <p>📧 jfquinterop@ufpso.edu.co</p>
+
+                <p>📍 Ocaña , Colombia</p>
+
+            </div>
+
+            <div class="seccion">
+
+                <h2>Habilidades</h2>
+
+                <div class="habilidad">HTML5</div>
+
+                <div class="habilidad">CSS3</div>
+
+                <div class="habilidad">JavaScript</div>
+
+                <div class="habilidad">Git & GitHub</div>
+
+                <div class="habilidad">Responsive Design</div>
+
+            </div>
+
+            <div class="seccion">
+
+                <h2>Idiomas</h2>
+
+                <p>Español</p>
+
+                <p>Inglés Básico</p>
+
+            </div>
+
+        </div>
+
+        <!-- =========================
+             DERECHA
+        ========================= -->
+
+        <div class="derecha">
+
+            <h2 class="titulo">Perfil Profesional</h2>
+
+            <p class="texto">
+
+                Soy desarrollador web con conocimientos en HTML5,
+                CSS3 y diseño responsive. Me caracterizo por ser
+                creativo, responsable y apasionado por la tecnología
+                y el desarrollo de interfaces modernas.
+
+            </p>
+
+            <h2 class="titulo">Experiencia Laboral</h2>
+
+            <div class="card">
+
+                <h3>Desarrollador Frontend</h3>
+
+                <span>2026 - Actualidad</span>
+
+                <p>
+
+                    Desarrollo de páginas web modernas utilizando
+                    HTML, CSS y JavaScript con diseños adaptables
+                    y elegantes.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Diseñador Web</h3>
+
+                <span>2025 - 2026</span>
+
+                <p>
+
+                    Creación de interfaces visuales modernas y
+                    optimización de experiencia de usuario.
+
+                </p>
+
+            </div>
+
+            <h2 class="titulo">Educación</h2>
+
+            <div class="card">
+
+                <h3>Ingeniería de Sistemas</h3>
+
+                <span>2025 - Actualidad</span>
+
+                <p>
+
+                    Formación en programación, bases de datos,
+                    desarrollo web y tecnologías modernas.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
